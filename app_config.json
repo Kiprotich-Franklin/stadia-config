@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 9,
   "latestVersionName": "1.0.0.9",
-  "minRequiredVersionCode": 1,
+  "minRequiredVersionCode": 9,
   "forceUpdate": false,
   "updateTitle": "Stadia v1.0.0.9 Available",
   "updateMessage": "Stadia v1.0.0.9 includes the redesigned Total Station A4 PDF Field Book exporter with 3-Pass Virtual Segmenter Engine.",
