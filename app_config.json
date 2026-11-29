@@ -8,6 +8,7 @@
   "mpesaWebhookUrl": "https://script.google.com/macros/s/AKfycbwgYwN3JapWaG5LbCNiTsSEDJkVPmysS8jxNC6XHWO0ZqqDgf3HAssm3cX8xAZYYjkS/exec",
   "paymentChannels": {
     "isDarajaLive": false,
+    "isGoogleBillingLive": false,
     "activeShortcode": "174379",
     "primaryChannel": {
       "vendorId": "STADIA_HQ",
@@ -16,7 +17,16 @@
       "accountName": "Stadia Field Sheets",
       "tillNumber": "1939370"
     },
-    "vendorChannels": []
+    "vendorChannels": [],
+    "googlePlayProductIds": {
+      "twoPegPdfPad": "stadia_20_sheets_pad",
+      "twoPegPdfPack": "stadia_150_sheets_pack",
+      "twoPegPdfEnterprise": "stadia_1000_sheets_enterprise",
+      "tsPdfPad": "ts_pdf_20_sheets_pad",
+      "tsPdfPack": "ts_pdf_150_sheets_pack",
+      "tsPdfEnterprise": "ts_pdf_1000_sheets_enterprise",
+      "unlimitedPass": "stadia_30day_unlimited_pass"
+    }
   },
   "validPromoCodes": [
     "BPC112026"
