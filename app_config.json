@@ -41,7 +41,7 @@
         "currencySymbol": "KSh ",
         "bookPricing": {
           "twoPegPdf": { "sheets20Ksh": 50.00, "sheets150Ksh": 150.00, "sheets1kKsh": 800.00, "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 } },
-          "twoPegCsv": { "sheets20Ksh": 50.00, "sheets150Ksh": 150.00, "sheets1kKsh": 800.00, "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 } },
+          "twoPegCsv": { "sheets20Ksh": 150.00, "sheets150Ksh": 450.00, "sheets1kKsh": 2400.00, "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 } },
           "levellingPdf": { "sheets20Ksh": 50.00, "sheets150Ksh": 300.00, "sheets1kKsh": 450.00, "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 } },
           "levellingCsv": { "sheets20Ksh": 45.00, "sheets150Ksh": 250.00, "sheets1kKsh": 350.00, "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 } },
           "tsPdf": { "sheets20Ksh": 500.00, "sheets150Ksh": 2000.00, "sheets1kKsh": 10000.00, "payg": { "p1": 75.00, "p2_20": 50.00, "p21plus": 20.00 } },
