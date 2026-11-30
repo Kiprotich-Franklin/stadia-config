@@ -32,44 +32,86 @@
     "BPC112026"
   ],
   "pricing": {
-    "currency": "KSh",
+    "defaultCountry": "KE",
     "promoBanner": "📐 FIELD SEASON SALE: Dynamic Bulk Sheet Rates!",
-    "bookPricing": {
-      "twoPegPdf": {
-        "sheets20Ksh": 50.00,
-        "sheets150Ksh": 150.00,
-        "sheets1kKsh": 800.00,
-        "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 }
+    "countryRegions": {
+      "KE": {
+        "countryName": "Kenya 🇰🇪",
+        "currency": "KSh",
+        "currencySymbol": "KSh ",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 50.00, "sheets150Ksh": 150.00, "sheets1kKsh": 800.00, "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 } },
+          "twoPegCsv": { "sheets20Ksh": 50.00, "sheets150Ksh": 150.00, "sheets1kKsh": 800.00, "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 } },
+          "levellingPdf": { "sheets20Ksh": 50.00, "sheets150Ksh": 300.00, "sheets1kKsh": 450.00, "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 } },
+          "levellingCsv": { "sheets20Ksh": 45.00, "sheets150Ksh": 250.00, "sheets1kKsh": 350.00, "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 } },
+          "tsPdf": { "sheets20Ksh": 500.00, "sheets150Ksh": 2000.00, "sheets1kKsh": 10000.00, "payg": { "p1": 75.00, "p2_20": 50.00, "p21plus": 20.00 } },
+          "tsCsv": { "sheets20Ksh": 50.00, "sheets150Ksh": 100.00, "sheets1kKsh": 800.00, "payg": { "p1": 50.00, "p2_20": 25.00, "p21plus": 15.00 } }
+        }
       },
-      "twoPegCsv": {
-        "sheets20Ksh": 50.00,
-        "sheets150Ksh": 150.00,
-        "sheets1kKsh": 800.00,
-        "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 }
+      "UG": {
+        "countryName": "Uganda 🇺🇬",
+        "currency": "UGX",
+        "currencySymbol": "UGX ",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 1500, "sheets150Ksh": 4500, "sheets1kKsh": 24000, "payg": { "p1": 300, "p2_20": 100, "p21plus": 50 } },
+          "twoPegCsv": { "sheets20Ksh": 1500, "sheets150Ksh": 4500, "sheets1kKsh": 24000, "payg": { "p1": 300, "p2_20": 100, "p21plus": 50 } },
+          "levellingPdf": { "sheets20Ksh": 1500, "sheets150Ksh": 9000, "sheets1kKsh": 13500, "payg": { "p1": 300, "p2_20": 100, "p21plus": 50 } },
+          "levellingCsv": { "sheets20Ksh": 1350, "sheets150Ksh": 7500, "sheets1kKsh": 10500, "payg": { "p1": 300, "p2_20": 100, "p21plus": 50 } },
+          "tsPdf": { "sheets20Ksh": 15000, "sheets150Ksh": 60000, "sheets1kKsh": 300000, "payg": { "p1": 2250, "p2_20": 1500, "p21plus": 600 } },
+          "tsCsv": { "sheets20Ksh": 1500, "sheets150Ksh": 3000, "sheets1kKsh": 24000, "payg": { "p1": 1500, "p2_20": 750, "p21plus": 450 } }
+        }
       },
-      "levellingPdf": {
-        "sheets20Ksh": 50.00,
-        "sheets150Ksh": 300.00,
-        "sheets1kKsh": 450.00,
-        "payg": { "p1": 10.00, "p2_20": 3.00, "p21plus": 1.50 }
+      "TZ": {
+        "countryName": "Tanzania 🇹🇿",
+        "currency": "TZS",
+        "currencySymbol": "TSh ",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 1000, "sheets150Ksh": 3000, "sheets1kKsh": 16000, "payg": { "p1": 200, "p2_20": 60, "p21plus": 30 } },
+          "twoPegCsv": { "sheets20Ksh": 1000, "sheets150Ksh": 3000, "sheets1kKsh": 16000, "payg": { "p1": 200, "p2_20": 50, "p21plus": 30 } },
+          "levellingPdf": { "sheets20Ksh": 1000, "sheets150Ksh": 6000, "sheets1kKsh": 9000, "payg": { "p1": 200, "p2_20": 60, "p21plus": 30 } },
+          "levellingCsv": { "sheets20Ksh": 900, "sheets150Ksh": 5000, "sheets1kKsh": 7000, "payg": { "p1": 200, "p2_20": 50, "p21plus": 30 } },
+          "tsPdf": { "sheets20Ksh": 10000, "sheets150Ksh": 40000, "sheets1kKsh": 200000, "payg": { "p1": 1500, "p2_20": 1000, "p21plus": 400 } },
+          "tsCsv": { "sheets20Ksh": 1000, "sheets150Ksh": 2000, "sheets1kKsh": 16000, "payg": { "p1": 1000, "p2_20": 500, "p21plus": 300 } }
+        }
       },
-      "levellingCsv": {
-        "sheets20Ksh": 45.00,
-        "sheets150Ksh": 250.00,
-        "sheets1kKsh": 350.00,
-        "payg": { "p1": 10.00, "p2_20": 2.50, "p21plus": 1.50 }
+      "US": {
+        "countryName": "United States 🇺🇸",
+        "currency": "USD",
+        "currencySymbol": "$",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 0.99, "sheets150Ksh": 2.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.20, "p2_20": 0.10, "p21plus": 0.05 } },
+          "twoPegCsv": { "sheets20Ksh": 0.99, "sheets150Ksh": 2.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.20, "p2_20": 0.08, "p21plus": 0.05 } },
+          "levellingPdf": { "sheets20Ksh": 0.99, "sheets150Ksh": 5.99, "sheets1kKsh": 8.99, "payg": { "p1": 0.20, "p2_20": 0.10, "p21plus": 0.05 } },
+          "levellingCsv": { "sheets20Ksh": 0.89, "sheets150Ksh": 4.99, "sheets1kKsh": 6.99, "payg": { "p1": 0.20, "p2_20": 0.08, "p21plus": 0.05 } },
+          "tsPdf": { "sheets20Ksh": 4.99, "sheets150Ksh": 19.99, "sheets1kKsh": 79.99, "payg": { "p1": 1.50, "p2_20": 1.00, "p21plus": 0.40 } },
+          "tsCsv": { "sheets20Ksh": 0.99, "sheets150Ksh": 1.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.99, "p2_20": 0.50, "p21plus": 0.30 } }
+        }
       },
-      "tsPdf": {
-        "sheets20Ksh": 500.00,
-        "sheets150Ksh": 2000.00,
-        "sheets1kKsh": 10000.00,
-        "payg": { "p1": 75.00, "p2_20": 50.00, "p21plus": 20.00 }
+      "GB": {
+        "countryName": "United Kingdom 🇬🇧",
+        "currency": "GBP",
+        "currencySymbol": "£",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 0.79, "sheets150Ksh": 2.49, "sheets1kKsh": 11.99, "payg": { "p1": 0.15, "p2_20": 0.08, "p21plus": 0.04 } },
+          "twoPegCsv": { "sheets20Ksh": 0.79, "sheets150Ksh": 2.49, "sheets1kKsh": 11.99, "payg": { "p1": 0.15, "p2_20": 0.06, "p21plus": 0.04 } },
+          "levellingPdf": { "sheets20Ksh": 0.79, "sheets150Ksh": 4.99, "sheets1kKsh": 7.49, "payg": { "p1": 0.15, "p2_20": 0.08, "p21plus": 0.04 } },
+          "levellingCsv": { "sheets20Ksh": 0.69, "sheets150Ksh": 3.99, "sheets1kKsh": 5.99, "payg": { "p1": 0.15, "p2_20": 0.06, "p21plus": 0.04 } },
+          "tsPdf": { "sheets20Ksh": 3.99, "sheets150Ksh": 15.99, "sheets1kKsh": 64.99, "payg": { "p1": 1.20, "p2_20": 0.80, "p21plus": 0.30 } },
+          "tsCsv": { "sheets20Ksh": 0.79, "sheets150Ksh": 1.49, "sheets1kKsh": 11.99, "payg": { "p1": 0.80, "p2_20": 0.40, "p21plus": 0.25 } }
+        }
       },
-      "tsCsv": {
-        "sheets20Ksh": 50.00,
-        "sheets150Ksh": 100.00,
-        "sheets1kKsh": 800.00,
-        "payg": { "p1": 50.00, "p2_20": 25.00, "p21plus": 15.00 }
+      "DE": {
+        "countryName": "Germany 🇩🇪",
+        "currency": "EUR",
+        "currencySymbol": "€",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 0.89, "sheets150Ksh": 2.79, "sheets1kKsh": 13.99, "payg": { "p1": 0.18, "p2_20": 0.09, "p21plus": 0.04 } },
+          "twoPegCsv": { "sheets20Ksh": 0.89, "sheets150Ksh": 2.79, "sheets1kKsh": 13.99, "payg": { "p1": 0.18, "p2_20": 0.07, "p21plus": 0.04 } },
+          "levellingPdf": { "sheets20Ksh": 0.89, "sheets150Ksh": 5.49, "sheets1kKsh": 8.19, "payg": { "p1": 0.18, "p2_20": 0.09, "p21plus": 0.04 } },
+          "levellingCsv": { "sheets20Ksh": 0.79, "sheets150Ksh": 4.49, "sheets1kKsh": 6.49, "payg": { "p1": 0.18, "p2_20": 0.07, "p21plus": 0.04 } },
+          "tsPdf": { "sheets20Ksh": 4.49, "sheets150Ksh": 17.99, "sheets1kKsh": 74.99, "payg": { "p1": 1.35, "p2_20": 0.90, "p21plus": 0.35 } },
+          "tsCsv": { "sheets20Ksh": 0.89, "sheets150Ksh": 1.79, "sheets1kKsh": 13.99, "payg": { "p1": 0.90, "p2_20": 0.45, "p21plus": 0.28 } }
+        }
       }
     }
   }
