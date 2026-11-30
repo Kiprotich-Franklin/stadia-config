@@ -112,6 +112,19 @@
           "tsPdf": { "sheets20Ksh": 4.49, "sheets150Ksh": 17.99, "sheets1kKsh": 74.99, "payg": { "p1": 1.35, "p2_20": 0.90, "p21plus": 0.35 } },
           "tsCsv": { "sheets20Ksh": 0.89, "sheets150Ksh": 1.79, "sheets1kKsh": 13.99, "payg": { "p1": 0.90, "p2_20": 0.45, "p21plus": 0.28 } }
         }
+      },
+      "INT": {
+        "countryName": "International 🌐",
+        "currency": "USD",
+        "currencySymbol": "$",
+        "bookPricing": {
+          "twoPegPdf": { "sheets20Ksh": 0.99, "sheets150Ksh": 2.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.20, "p2_20": 0.10, "p21plus": 0.05 } },
+          "twoPegCsv": { "sheets20Ksh": 0.99, "sheets150Ksh": 2.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.20, "p2_20": 0.08, "p21plus": 0.05 } },
+          "levellingPdf": { "sheets20Ksh": 0.99, "sheets150Ksh": 5.99, "sheets1kKsh": 8.99, "payg": { "p1": 0.20, "p2_20": 0.10, "p21plus": 0.05 } },
+          "levellingCsv": { "sheets20Ksh": 0.89, "sheets150Ksh": 4.99, "sheets1kKsh": 6.99, "payg": { "p1": 0.20, "p2_20": 0.08, "p21plus": 0.05 } },
+          "tsPdf": { "sheets20Ksh": 4.99, "sheets150Ksh": 19.99, "sheets1kKsh": 79.99, "payg": { "p1": 1.50, "p2_20": 1.00, "p21plus": 0.40 } },
+          "tsCsv": { "sheets20Ksh": 0.99, "sheets150Ksh": 1.99, "sheets1kKsh": 14.99, "payg": { "p1": 0.99, "p2_20": 0.50, "p21plus": 0.30 } }
+        }
       }
     }
   }
