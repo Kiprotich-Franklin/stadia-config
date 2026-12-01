@@ -82,4 +82,4 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COMPANY
 For support, waivers, or privacy rights requests:
 * **Stadia Support & Privacy Team**
 * **Email**: kiprotichfranklin4@gmail.com
-* **Website**: https://stadiasurveys.co.ke
+* **Phone**: +25418854123
