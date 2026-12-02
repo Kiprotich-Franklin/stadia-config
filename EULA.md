@@ -2,7 +2,7 @@
 
 **Last Updated: November 22, 2026**
 
-This End User License Agreement ("Agreement" or "EULA") is a binding legal contract between **Cheserton Geospatial Solutions** ("Company", "we", "us", or "our") and you ("User", "Licensee", or "you") regarding your access to and use of the **Stadia** mobile application, software, data structures, and associated documentation (collectively, the "Application").
+This End User License Agreement ("Agreement" or "EULA") is a binding legal contract between **Cheserton Geospatial Solutions** ("Company", "we", "us", or "our") and you ("User", "Licensee", or "you") regarding your access to and use of the **Stadia Field Survey Suite** mobile application, software, data structures, and associated documentation (collectively, the "Application").
 
 PLEASE READ THIS AGREEMENT CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING THE APPLICATION. BY DOWNLOADING, INSTALLING, OR USING STADIA, YOU AGREE TO BE BOUND BY THE TERMS OF THIS EULA.
 
@@ -80,6 +80,6 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COMPANY
 
 ### 11. CONTACT INFORMATION
 For support, waivers, or privacy rights requests:
-* **Stadia Support & Privacy Team**
+**Stadia Support & Privacy Team**
 * **Email**: kiprotichfranklin4@gmail.com
-* **Phone**: +25418854123
+* **Phone**: +25418 854 123
