@@ -83,4 +83,4 @@ For support, waivers, or privacy rights requests:
 **Stadia Support & Privacy Team**
 * **Email**: [kiprotichfranklin4@gmail.com](mailto:kiprotichfranklin4@gmail.com)
 * **Phone**: [+254718 854 123](tel:+25418854123)
-* **WhatsApp**: [Reach to us on WhatsApp](https://wa.me/message/KH2LGRRRYNEFI1)
+* **WhatsApp**: Reach us on [WhatsApp](https://wa.me/message/KH2LGRRRYNEFI1)
