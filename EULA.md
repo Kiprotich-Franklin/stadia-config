@@ -81,5 +81,5 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COMPANY
 ### 11. CONTACT INFORMATION
 For support, waivers, or privacy rights requests:
 **Stadia Support & Privacy Team**
-* **Email**: (mailto:kiprotichfranklin4@gmail.com)
-* **Phone**: (tel:+25418 854 123)
+* **Email**: [kiprotichfranklin4@gmail.com](mailto:kiprotichfranklin4@gmail.com)
+* **Phone**: [Call Support](tel:+25418854123)
