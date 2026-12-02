@@ -1,13 +1,13 @@
 # Stadia Field Survey Suite v1.0.0.9 Release Notes
-**Release Date:** November 22, 2026 | **Version:** 1.0.0.9 (9)
+**Release Date:** December 2, 2026 | **Version:** 1.0.0.9 (9)
 
 ### Key Features & Enhancements
 
-* 🛒 **Multi-Item Shopping Cart**: Full-screen Items Checkout Sub-Screen with 1-hour persistent cart auto-expiry.
-* 💳 **Payment Options**: Integrated Safaricom M-Pesa Xpress and Google Play Billing v7.1.1 (Consumable Sheet Handling).
-* 🌍 **Smart Region Auto-Detection**: Automatic currency (KSh, USD, EUR, GBP) and default payment mode selection.
-* 📌 **MS Excel-Style Freeze Panes**: Pinned Station & Target columns during horizontal observation table panning.
-* 🔍 **Pinch-to-Zoom**: Pinch gesture zooming on all TS and Levelling observation tables with floating 100% Reset Pill.
-* ⌨️ **Stadia Keypad v2**: Top-row navigation bar and centered live column name preview bar.
+* 🛒 **Multi-Item Shopping Cart**: Full-screen Items Checkout Sub-Screen with increased cart holding window.
+* 💳 **Payment Options**: Integrated Safaricom M-Pesa Lipa na M-Pesa and Google Play Billing v7.1.1 (Consumable Sheet Handling).
+* 🌍 **Smart Region Auto-Detection**: Automatic currency and default payment mode selection.
+* 📌 **Improved Observation Table Features**: User friendly interactions during horizontal observation table panning.
+* 🔍 **Pinch-to-Zoom**: Incorporated zoom feature on all TS and Levelling observation tables with floating 100% Reset Pill.
+* ⌨️ **Stadia Keypad v2**: Improved user experience features when using Stadia Keypad.
 * 🔔 **System Bar Notifications**: Direct 'Open File' and 'Share' action buttons for exported PDF/CSV reports.
-* 🎁 **Promo Code Engine**: Integrated BPC112026 promo code for unlimited sheet export authorization.
+* 🎁 **Promo Code Engine**: Integrated promo code for unlimited sheet export authorization during Beta Testing.
