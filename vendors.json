@@ -3,12 +3,28 @@
     "KIM-SURVEYS": {
       "vendorId": "VND_001",
       "vendorName": "Kimani Surveying Consultants",
+      "prefix": "KC",
       "discountPercent": 10,
+      "commissionRate": 0.10
+    },
+    "ELDORET-CONST": {
+      "vendorId": "VND_002",
+      "vendorName": "Eldoret Construction",
+      "prefix": "EC",
+      "discountPercent": 15,
       "commissionRate": 0.15
+    },
+    "MOMBASA-ROAD": {
+      "vendorId": "VND_003",
+      "vendorName": "Mombasa Road & Bridges Eng.",
+      "prefix": "MRB",
+      "discountPercent": 12,
+      "commissionRate": 0.12
     },
     "BPC112026": {
       "vendorId": "VND_BPC",
       "vendorName": "BPC Partner",
+      "prefix": "BPC",
       "isUnlimited": true
     }
   }
