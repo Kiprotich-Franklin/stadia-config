@@ -4,18 +4,18 @@
   "minRequiredVersionCode": 9,
   "forceUpdate": false,
   "updateTitle": "Stadia v1.0.0.9 Available",
-  "updateMessage": "Stadia v1.0.0.9 includes the redesigned Total Station A4 PDF Field Book exporter with 3-Pass Virtual Segmenter Engine.",
+  "updateMessage": "Stadia v1.0.0.9 includes the redesigned Total Station A4 PDF Field Book exporter.",
   "mpesaWebhookUrl": "https://script.google.com/macros/s/AKfycbwgYwN3JapWaG5LbCNiTsSEDJkVPmysS8jxNC6XHWO0ZqqDgf3HAssm3cX8xAZYYjkS/exec",
   "paymentChannels": {
-    "isDarajaLive": true,
+    "isDarajaLive": false,
     "isGoogleBillingLive": false,
     "activeShortcode": "174379",
     "primaryChannel": {
       "vendorId": "STADIA_HQ",
       "vendorName": "Cheserton Geospatial Systems",
-      "paybillNumber": "174379",
+      "paybillNumber": "8172072",
       "accountName": "Stadia Field Sheets",
-      "tillNumber": "174379"
+      "tillNumber": "1939370"
     },
     "vendorChannels": [],
     "googlePlayProductIds": {
@@ -29,8 +29,12 @@
     }
   },
   "validPromoCodes": [
-    "BPC112026"
+    "BPC112026",
+    "KC122026-01",
+    "EC122026-03",
+    "MRB122026-05"
   ],
+  "vendorsRegistryUrl": "https://raw.githubusercontent.com/Kiprotich-Franklin/stadia-config/main/vendors.json",
   "pricing": {
     "defaultCountry": "KE",
     "promoBanner": "📐 FIELD SEASON SALE: Dynamic Bulk Sheet Rates!",
