@@ -1,0 +1,15 @@
+{
+  "vendors": {
+    "KIM-SURVEYS": {
+      "vendorId": "VND_001",
+      "vendorName": "Kimani Surveying Consultants",
+      "discountPercent": 10,
+      "commissionRate": 0.15
+    },
+    "BPC112026": {
+      "vendorId": "VND_BPC",
+      "vendorName": "BPC Partner",
+      "isUnlimited": true
+    }
+  }
+}
