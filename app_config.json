@@ -1,11 +1,11 @@
 {
-  "latestVersionCode": 9,
-  "latestVersionName": "1.0.0.9",
-  "minRequiredVersionCode": 9,
+  "latestVersionCode": 10,
+  "latestVersionName": "1.0.0.9a",
+  "minRequiredVersionCode": 10,
   "forceUpdate": false,
-  "updateTitle": "Stadia v1.0.0.9 Available",
-  "updateMessage": "Stadia v1.0.0.9 includes the redesigned Total Station A4 PDF Field Book exporter.",
-  "updateUrl": "https://raw.githubusercontent.com/Kiprotich-Franklin/Stadia_Field/main/Stadia_Field_v1.0.0.9.apk",
+  "updateTitle": "Stadia v1.0.0.9a Available",
+  "updateMessage": "Stadia v1.0.0.9a includes the redesigned Total Station A4 PDF Field Book exporter.",
+  "updateUrl": "https://raw.githubusercontent.com/Kiprotich-Franklin/Stadia_Field/main/Stadia_Field_v1.0.0.9a.apk",
   "mpesaWebhookUrl": "https://script.google.com/macros/s/AKfycbwgYwN3JapWaG5LbCNiTsSEDJkVPmysS8jxNC6XHWO0ZqqDgf3HAssm3cX8xAZYYjkS/exec",
   "paymentChannels": {
     "isDarajaLive": false,
