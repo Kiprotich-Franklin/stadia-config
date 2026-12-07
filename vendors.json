@@ -2,8 +2,8 @@
   "vendors": {
     "KIM-SURVEYS": {
       "vendorId": "VND_001",
-      "vendorName": "Kimani Surveying Consultants",
-      "prefix": "KC",
+      "vendorName": "Faymeg Surveying Consultants",
+      "prefix": "FM",
       "discountPercent": 10,
       "commissionRate": 0.10
     },
