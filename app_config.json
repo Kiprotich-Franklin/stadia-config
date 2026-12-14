@@ -10,7 +10,7 @@
   "paymentChannels": {
     "isDarajaLive": false,
     "isGoogleBillingLive": false,
-    "activeShortcode": "174379",
+    "activeShortcode": "1459612",
     "primaryChannel": {
       "vendorId": "STADIA_HQ",
       "vendorName": "Cheserton Geospatial Systems",
