@@ -3,4 +3,4 @@
 
 ### App version:
 
-* 🔁 **You're all caught up!**: You are using the latest version - v1.0.0.3.
+* 🔁 **You're all caught up!**: You are using the latest version - v1.0.0.13.
