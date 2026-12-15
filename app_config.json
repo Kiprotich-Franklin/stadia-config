@@ -8,7 +8,7 @@
   "updateUrl": "https://raw.githubusercontent.com/Kiprotich-Franklin/Stadia_Field/main/Stadia_Field_v1.0.0.13.apk",
   "mpesaWebhookUrl": "https://script.google.com/macros/s/AKfycbwgYwN3JapWaG5LbCNiTsSEDJkVPmysS8jxNC6XHWO0ZqqDgf3HAssm3cX8xAZYYjkS/exec",
   "paymentChannels": {
-    "isDarajaLive": false,
+    "isDarajaLive": true,
     "isGoogleBillingLive": false,
     "activeShortcode": "1459612",
     "primaryChannel": {
