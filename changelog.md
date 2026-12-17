@@ -3,4 +3,4 @@
 
 
 
-🔁 **You're all caught up!** You are using the latest version - v1.0.0.13.
+**You're all caught up!** You are using the latest version - v1.0.0.13.
